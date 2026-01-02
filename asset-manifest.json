@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/github.io/hex-2025-react-cra/static/css/main.0c0a3ff0.css",
+    "main.js": "/github.io/hex-2025-react-cra/static/js/main.b86cea66.js",
+    "static/js/453.b6d77fab.chunk.js": "/github.io/hex-2025-react-cra/static/js/453.b6d77fab.chunk.js",
+    "static/media/logo.svg": "/github.io/hex-2025-react-cra/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/github.io/hex-2025-react-cra/index.html",
+    "main.0c0a3ff0.css.map": "/github.io/hex-2025-react-cra/static/css/main.0c0a3ff0.css.map",
+    "main.b86cea66.js.map": "/github.io/hex-2025-react-cra/static/js/main.b86cea66.js.map",
+    "453.b6d77fab.chunk.js.map": "/github.io/hex-2025-react-cra/static/js/453.b6d77fab.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c0a3ff0.css",
+    "static/js/main.b86cea66.js"
+  ]
+}
